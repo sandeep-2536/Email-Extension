@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gmail Summarizer</title>
+    <style>
+    
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            width: 320px; 
+            padding: 20px;
+            background-color: #f7f7f7; /* Very light background */
+            color: #333;
+            margin: 0;
+        }
+
+        /* Header Styling */
+        h3 {
+            color: #1a73e8; /* Google Blue for a clean look */
+            font-size: 18px;
+            font-weight: 600;
+            padding-bottom: 10px;
+            margin-top: 0;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        h3::before {
+            content: '🧠'; /* Emoji icon */
+            margin-right: 8px;
+            font-size: 20px;
+        }
+        h4 {
+            color: #555;
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+
+        /* Button Styling (Clean and prominent) */
+        #summarizeBtn {
+            background-color: #1a73e8; /* Primary blue button */
+            color: white;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 6px; /* Slightly rounder edges */
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 500;
+            width: 100%;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+            transition: background-color 0.2s, box-shadow 0.2s;
+        }
+        #summarizeBtn:hover {
+            background-color: #155bb5; /* Darker blue on hover */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Summary Output Styling (Card effect) */
+        #summary-container {
+            background-color: white;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px; /* Defined border radius */
+            min-height: 70px; /* More substantial min height */
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); /* Lightest shadow for card effect */
+        }
+        #summary {
+            white-space: pre-wrap;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h3>Gemini Email Summarizer</h3>
+
+    <button id="summarizeBtn">Summarize Email</button>
+
+    <h4>Summary</h4>
+    <div id="summary-container">
+        <p id="summary">Click 'Summarize Email' to get started.</p>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

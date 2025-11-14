@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Email Summarizer",
+  "description": "Summarize opened Gmail emails with Gemini API",
+  "version": "1.0",
+  "permissions": [
+    "scripting",
+    "storage"
+    
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "http://localhost:8080/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "oauth2": {
+    "client_id": "284920811301-r1bn37tde5jo4mn1h4e1mqfag4tll3p9.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly",
+      "email"
+    ]
+  }
+}
